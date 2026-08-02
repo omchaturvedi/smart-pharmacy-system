@@ -1,0 +1,46 @@
+{
+  "ai_recommendation_logs": [
+    {
+      "id": "64d2b274cf8f2b1d74a001a1",
+      "patient_id": 1,
+      "symptoms_input": "I have a high fever, severe headache, and some body pain.",
+      "tokens_extracted": ["fever", "headache", "pain"],
+      "recommended_medicines": [
+        {
+          "medicine_id": 1,
+          "name": "Paracetamol",
+          "match_score": 0.95,
+          "matched_keywords": ["fever", "headache", "body pain"]
+        },
+        {
+          "medicine_id": 4,
+          "name": "Ibuprofen",
+          "match_score": 0.80,
+          "matched_keywords": ["pain", "headache"]
+        }
+      ],
+      "fallback_triggered": false,
+      "python_service_called": true,
+      "timestamp": "2026-08-02T18:00:00Z"
+    }
+  ],
+  "chatbot_chats": [
+    {
+      "id": "64d2b2c4cf8f2b1d74a001a2",
+      "session_id": "session-uuid-88991122",
+      "patient_id": 1,
+      "conversation": [
+        {
+          "sender": "PATIENT",
+          "message": "Hi, I have a dry cough and throat irritation.",
+          "timestamp": "2026-08-02T18:05:00Z"
+        },
+        {
+          "sender": "BOT",
+          "message": "Hello! It sounds like you are experiencing throat discomfort. Based on dry cough and throat irritation, I can suggest looking into allergy relievers like Cetirizine if it is allergic, or a throat lozenge. Would you like to view matching medications in nearby pharmacies?",
+          "timestamp": "2026-08-02T18:05:15Z"
+        }
+      ]
+    }
+  ]
+}
